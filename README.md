@@ -87,19 +87,39 @@
 
 ## 🧪 Test Results
 
-### 구매 영수증
+### 구매 · 환불 영수증 비교
 
-![Purchase Receipt](03_Test_Result/purchase_receipt.png)
-
-### 환불 영수증
-
-![Refund Receipt](03_Test_Result/refund_receipt.png)
+<table>
+  <tr>
+    <th align="center">🛒 구매 영수증</th>
+    <th align="center">↩️ 환불 영수증</th>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="03_Test_Result/purchase_receipt.png" alt="Purchase Receipt" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <img src="03_Test_Result/refund_receipt.png" alt="Refund Receipt" width="100%" />
+    </td>
+  </tr>
+</table>
 
 ### 환불 전후 재고 비교
 
-| 환불 전 | 환불 후 |
-| --- | --- |
-| ![Stock Before Refund](03_Test_Result/stock_before_refund.png) | ![Stock After Refund](03_Test_Result/stock_after_refund.png) |
+<table>
+  <tr>
+    <th align="center">📦 환불 전</th>
+    <th align="center">📥 환불 후</th>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="03_Test_Result/stock_before_refund.png" alt="Stock Before Refund" width="100%" />
+    </td>
+    <td align="center" width="50%">
+      <img src="03_Test_Result/stock_after_refund.png" alt="Stock After Refund" width="100%" />
+    </td>
+  </tr>
+</table>
 
 **검증 항목**
 - 구매 영수증 출력 결과 확인
